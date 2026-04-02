@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recursive Max-Min Finder Visualizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-brand">MaxMin<span class="accent">Viz</span></div>
+    <div class="nav-links">
+      <a href="#about"></a>
+      <a href="#team"></a>
+      <a href="#features"></a>
+      <a href="visualizer.html" class="nav-btn">Launch Visualizer</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <!-- Mobile Navigation Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#team">Team</a>
+    <a href="#features">Features</a>
+    <a href="visualizer.html">Launch Visualizer</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg-circles">
+      <div class="circle c1"></div>
+      <div class="circle c2"></div>
+      <div class="circle c3"></div>
+    </div>
+    <div class="hero-content fade-in">
+      <span class="hero-badge">Divide &amp; Conquer Algorithm</span>
+      <h1 class="hero-title">Recursive<br/><span class="highlight">Max-Min</span><br/>Finder Visualizer</h1>
+      <p class="hero-subtitle">An interactive educational tool that demonstrates how recursion works in finding minimum and maximum values using the Divide and Conquer strategy — step by step, visually.</p>
+      <div class="hero-cta">
+        <a href="visualizer.html" class="btn-primary">Start Visualization</a>
+        <a href="#about" class="btn-outline">Learn More</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">O(n)</span>
+          <span class="stat-label">Time Complexity</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">O(log n)</span>
+          <span class="stat-label">Space Complexity</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">D&amp;C</span>
+          <span class="stat-label">Strategy</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual fade-in-right">
+      <div class="array-preview">
+        <div class="array-label">Input Array</div>
+        <div class="array-boxes">
+          <div class="abox">3</div>
+          <div class="abox">1</div>
+          <div class="abox">7</div>
+          <div class="abox abox-highlight">9</div>
+          <div class="abox">2</div>
+          <div class="abox">5</div>
+        </div>
+        <div class="result-preview">
+          <div class="res-card res-min">Min: <strong>1</strong></div>
+          <div class="res-card res-max">Max: <strong>9</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">About the Project</span>
+        <h2>What is this Visualizer?</h2>
+        <p class="section-desc">Understanding recursion through visual interaction</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-icon">&#x1F300;</div>
+          <h3>Recursion</h3>
+          <p>A function that calls itself with a smaller sub-problem until it reaches a base case. It is the backbone of Divide and Conquer algorithms.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">&#x2702;</div>
+          <h3>Divide &amp; Conquer</h3>
+          <p>Break the problem into smaller halves, solve each recursively, then combine results. This achieves optimal comparisons compared to linear search.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">&#x1F4CA;</div>
+          <h3>The Problem</h3>
+          <p>Given an array of n elements, find the minimum and maximum values using the fewest comparisons — achieving exactly 3n/2 - 2 comparisons.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">&#x1F441;</div>
+          <h3>Visualization</h3>
+          <p>Watch every recursive call unfold visually — see arrays split, sub-problems solved, and results merged back step by step in real time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <!-- <section class="team" id="team">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Our Team</span>
+        <h2>Meet the Developers</h2>
+        <p class="section-desc">Built with passion for learning and education</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar">Tp</div>
+          <h3 class="team-name">Tejas patil</h3>
+          <span class="team-role">Lead Developer</span>
+          <p class="team-desc">Frontend, algorithm design, and visualization logic</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">yc</div>
+          <h3 class="team-name">Yash Chavan</h3>
+          <span class="team-role">Backend Developer</span>
+          <p class="team-desc">C++ recursive algorithm and documentation</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">kp</div>
+          <h3 class="team-name">Rahul </h3>
+          <span class="team-role">UI/UX Designer</span>
+          <p class="team-desc">Interface design, animations, and user experience</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">SP</div>
+          <h3 class="team-name">Sneha P.</h3>
+          <span class="team-role">Documentation</span>
+          <p class="team-desc">Reports, PPT, and algorithm explanation</p>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Features</span>
+        <h2>What You Can Do</h2>
+        <p class="section-desc">A rich set of tools for learning and exploration</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon-wrap green">&#x1F4F9;</div>
+          <div class="feature-text">
+            <h4>Step-by-Step Visualization</h4>
+            <p>Watch each recursive call animate on screen, one step at a time with speed control.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap blue">&#x1F500;</div>
+          <div class="feature-text">
+            <h4>Recursive Breakdown</h4>
+            <p>See how the array is divided into halves and how results are merged back up the call stack.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap green">&#x1F3B2;</div>
+          <div class="feature-text">
+            <h4>Random Array Generator</h4>
+            <p>Generate a random array with one click and immediately run the visualization on it.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap blue">&#x1F4F1;</div>
+          <div class="feature-text">
+            <h4>Fully Responsive</h4>
+            <p>Works on desktops, tablets, and mobile phones with a clean adaptive layout.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap green">&#x1F31E;</div>
+          <div class="feature-text">
+            <h4>Dark Mode Toggle</h4>
+            <p>Switch between light and dark themes for comfortable viewing in any environment.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap blue">&#x23F1;</div>
+          <div class="feature-text">
+            <h4>Speed Control</h4>
+            <p>Adjust animation speed from slow to fast to match your learning pace.</p>
+          </div>
+        </div>
+      </div>
+      <div class="cta-center">
+        <a href="visualizer.html" class="btn-primary btn-large">Open the Visualizer Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">MaxMin<span class="accent">Viz</span></div>
+      <p class="footer-college">R.C. Patel Institute of Technology, Shirpur</p>
+      <p class="footer-copy">&copy; 2025 Recursive Max-Min Finder Visualizer. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

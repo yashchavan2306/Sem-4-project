@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Visualizer - Recursive Max-Min Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Top Header Bar -->
+  <header class="viz-header">
+    <a href="index.html" class="back-btn">&#8592; Back to Home</a>
+    <div class="viz-title">Max-Min Visualizer</div>
+    <button class="dark-toggle" id="darkToggle" title="Toggle Dark Mode">&#9790;</button>
+  </header>
+
+  <main class="viz-main">
+
+    <!-- Control Panel -->
+    <section class="control-panel">
+      <div class="input-group">
+        <label for="arrayInput">Enter numbers (comma-separated):</label>
+        <input type="text" id="arrayInput" placeholder="e.g. 33, 11, 44, 55, 66, 22" />
+      </div>
+      <div class="btn-row">
+        <button class="btn-green" id="btnVisualize">Visualize</button>
+        <button class="btn-blue" id="btnRandom">Random Array</button>
+        <button class="btn-gray" id="btnReset">Reset</button>
+      </div>
+      <div class="speed-control">
+        <label for="speedSlider">Animation Speed:</label>
+        <span class="speed-label">Slow</span>
+        <input type="range" id="speedSlider" min="1" max="5" value="3" />
+        <span class="speed-label">Fast</span>
+      </div>
+    </section>
+
+    <!-- Tree Visualization Area -->
+    <section class="tree-visualization-section" id="treeVizSection" style="display:none">
+      <h3 class="section-label">Divide & Conquer Visualizer</h3>
+      <div class="tree-container" id="treeContainer">
+        <!-- SVG for lines will be injected here -->
+        <svg class="tree-svg" id="treeSvg"></svg>
+        <div class="tree-levels" id="treeLevels"></div>
+      </div>
+    </section>
+
+    <!-- Final Stats Result (Simplified) -->
+    <section class="result-stats" id="resultStats" style="display:none">
+       <div id="comparisonSummary"></div>
+    </section>
+
+  </main>
+
+  <script src="visualizer.js"></script>
+</body>
+</html>
